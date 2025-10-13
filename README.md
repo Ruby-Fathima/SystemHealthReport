@@ -33,10 +33,9 @@ Finally the directory is compressed into a `tar.gz` file for easy sharing
 
 ## Commands Used
 
-```bash
+**1. Create a directory for reports**
 
-#1. Create a directory for reports
-mkdir ~/system_report
+        mkdir ~/system_report
 
 #2. Capture current date and time
 date > ~/system_report/date_time.txt
