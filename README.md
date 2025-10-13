@@ -9,7 +9,6 @@ Create a comprehensive system health report on a Linux machine usong simple linu
 The report should include system details,usage stats and top processes, all stored inside a single directory. 
 Finally the directory is compressed into a `tar.gz` file for easy sharing
 
-
 ---
 
 ## Tasks Breakdown
