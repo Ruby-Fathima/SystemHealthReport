@@ -33,31 +33,38 @@ Finally the directory is compressed into a `tar.gz` file for easy sharing
 
 ## Commands Used
 
-```bash
 
-#1. Create a directory for reports
-mkdir ~/system_report
+**1. Create a directory for reports**
 
-#2. Capture current date and time
-date > ~/system_report/date_time.txt
+		mkdir ~/system_report
 
-#3. Save System info (kernel version and  architecture)
-uname -a > ~/system_report/system_info.txt
+**2. Capture current date and time**
 
-#4. Memory usage
-free -h > ~/system_report/memory_usage.txt
+	    date > ~/system_report/date_time.txt
 
-#5. Disk usage
-df -h > ~/system_report/disk_usage.txt
+**3. Save System info (kernel version and  architecture)**
 
-#6. Top 10 processes by CPU
-ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%cpu | head -11 > ~/system_report/top_processes.txt
+		uname -a > ~/system_report/system_info.txt
 
-#7. Network information
-ip a > ~/system_report/network_info.txt
+**4. Memory usage**
 
-#8. Compress the Directory
-tar -czvf system_report.tar.gz ~/system_report
+		free -h > ~/system_report/memory_usage.txt
+
+**5. Disk usage**
+
+		df -h > ~/system_report/disk_usage.txt
+
+**6. Top 10 processes by CPU**
+
+		ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%cpu | head -11 > ~/system_report/top_processes.txt
+
+**7. Network information**
+
+		ip a > ~/system_report/network_info.txt
+
+**8. Compress the Directory**
+
+		tar -czvf system_report.tar.gz ~/system_report
 
 ---
 
